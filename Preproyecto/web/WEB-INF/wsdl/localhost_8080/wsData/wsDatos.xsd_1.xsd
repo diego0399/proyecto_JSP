@@ -1,0 +1,540 @@
+<?xml version='1.0' encoding='UTF-8'?><!-- Published by JAX-WS RI (http://jax-ws.java.net). RI's version is Metro/2.4.2 (UNKNOWN-17d59c9; 2018-09-26T15:16:30-0700) JAXWS-RI/2.3.1 JAXWS-API/2.3.1 JAXB-RI/2.3.1 JAXB-API/2.3.1 svn-revision#unknown. --><xs:schema xmlns:tns="http://Servicios/" xmlns:xs="http://www.w3.org/2001/XMLSchema" version="1.0" targetNamespace="http://Servicios/">
+
+<xs:element name="ActualizarEvento" type="tns:ActualizarEvento"/>
+
+<xs:element name="ActualizarEventoResponse" type="tns:ActualizarEventoResponse"/>
+
+<xs:element name="ActualizarGanado" type="tns:ActualizarGanado"/>
+
+<xs:element name="ActualizarGanadoResponse" type="tns:ActualizarGanadoResponse"/>
+
+<xs:element name="ActualizarUsuario" type="tns:ActualizarUsuario"/>
+
+<xs:element name="ActualizarUsuarioResponse" type="tns:ActualizarUsuarioResponse"/>
+
+<xs:element name="AgregarControlGestacion" type="tns:AgregarControlGestacion"/>
+
+<xs:element name="AgregarControlGestacionResponse" type="tns:AgregarControlGestacionResponse"/>
+
+<xs:element name="AgregarEvento" type="tns:AgregarEvento"/>
+
+<xs:element name="AgregarEventoResponse" type="tns:AgregarEventoResponse"/>
+
+<xs:element name="AgregarGanado" type="tns:AgregarGanado"/>
+
+<xs:element name="AgregarGanadoResponse" type="tns:AgregarGanadoResponse"/>
+
+<xs:element name="AgregarUsuario" type="tns:AgregarUsuario"/>
+
+<xs:element name="AgregarUsuarioResponse" type="tns:AgregarUsuarioResponse"/>
+
+<xs:element name="BorrarGestacion" type="tns:BorrarGestacion"/>
+
+<xs:element name="BorrarGestacionResponse" type="tns:BorrarGestacionResponse"/>
+
+<xs:element name="CurarGanado" type="tns:CurarGanado"/>
+
+<xs:element name="CurarGanadoResponse" type="tns:CurarGanadoResponse"/>
+
+<xs:element name="EditarEstadoGestacion" type="tns:EditarEstadoGestacion"/>
+
+<xs:element name="EditarEstadoGestacionResponse" type="tns:EditarEstadoGestacionResponse"/>
+
+<xs:element name="EditarProduccion" type="tns:EditarProduccion"/>
+
+<xs:element name="EditarProduccionResponse" type="tns:EditarProduccionResponse"/>
+
+<xs:element name="EliminarEvento" type="tns:EliminarEvento"/>
+
+<xs:element name="EliminarEventoResponse" type="tns:EliminarEventoResponse"/>
+
+<xs:element name="EliminarGanado" type="tns:EliminarGanado"/>
+
+<xs:element name="EliminarGanadoResponse" type="tns:EliminarGanadoResponse"/>
+
+<xs:element name="EliminarUsuario" type="tns:EliminarUsuario"/>
+
+<xs:element name="EliminarUsuarioResponse" type="tns:EliminarUsuarioResponse"/>
+
+<xs:element name="Exception" type="tns:Exception"/>
+
+<xs:element name="ListaDatosGenerales" type="tns:ListaDatosGenerales"/>
+
+<xs:element name="ListaDatosGeneralesResponse" type="tns:ListaDatosGeneralesResponse"/>
+
+<xs:element name="ListaEnGestacion" type="tns:ListaEnGestacion"/>
+
+<xs:element name="ListaEnGestacionResponse" type="tns:ListaEnGestacionResponse"/>
+
+<xs:element name="ListarCategoria" type="tns:ListarCategoria"/>
+
+<xs:element name="ListarCategoriaResponse" type="tns:ListarCategoriaResponse"/>
+
+<xs:element name="ListarComida" type="tns:ListarComida"/>
+
+<xs:element name="ListarComidaResponse" type="tns:ListarComidaResponse"/>
+
+<xs:element name="ListarEventos" type="tns:ListarEventos"/>
+
+<xs:element name="ListarEventosResponse" type="tns:ListarEventosResponse"/>
+
+<xs:element name="ListarGanado" type="tns:ListarGanado"/>
+
+<xs:element name="ListarGanadoEnfermo" type="tns:ListarGanadoEnfermo"/>
+
+<xs:element name="ListarGanadoEnfermoResponse" type="tns:ListarGanadoEnfermoResponse"/>
+
+<xs:element name="ListarGanadoResponse" type="tns:ListarGanadoResponse"/>
+
+<xs:element name="ListarMadres" type="tns:ListarMadres"/>
+
+<xs:element name="ListarMadresResponse" type="tns:ListarMadresResponse"/>
+
+<xs:element name="ListarPrivilegios" type="tns:ListarPrivilegios"/>
+
+<xs:element name="ListarPrivilegiosResponse" type="tns:ListarPrivilegiosResponse"/>
+
+<xs:element name="ListarProduccion" type="tns:ListarProduccion"/>
+
+<xs:element name="ListarProduccionResponse" type="tns:ListarProduccionResponse"/>
+
+<xs:element name="ListarUsuarios" type="tns:ListarUsuarios"/>
+
+<xs:element name="ListarUsuariosResponse" type="tns:ListarUsuariosResponse"/>
+
+<xs:element name="ListarVacas" type="tns:ListarVacas"/>
+
+<xs:element name="ListarVacasResponse" type="tns:ListarVacasResponse"/>
+
+<xs:element name="ValidarAcceso" type="tns:ValidarAcceso"/>
+
+<xs:element name="ValidarAccesoResponse" type="tns:ValidarAccesoResponse"/>
+
+<xs:complexType name="ActualizarUsuario">
+<xs:sequence>
+<xs:element name="IdUsuario" type="xs:int" minOccurs="0"/>
+<xs:element name="Nombre" type="xs:string" minOccurs="0"/>
+<xs:element name="Login" type="xs:string" minOccurs="0"/>
+<xs:element name="Password" type="xs:string" minOccurs="0"/>
+<xs:element name="Email" type="xs:string" minOccurs="0"/>
+<xs:element name="Estado" type="xs:boolean" minOccurs="0"/>
+<xs:element name="IdPrivilegio" type="xs:int" minOccurs="0"/>
+<xs:element name="arg7" type="xs:int" minOccurs="0"/>
+</xs:sequence>
+</xs:complexType>
+
+<xs:complexType name="ActualizarUsuarioResponse">
+<xs:sequence>
+<xs:element name="return" type="xs:int"/>
+</xs:sequence>
+</xs:complexType>
+
+<xs:complexType name="Exception">
+<xs:sequence>
+<xs:element name="message" type="xs:string" minOccurs="0"/>
+</xs:sequence>
+</xs:complexType>
+
+<xs:complexType name="ListarProduccion">
+<xs:sequence/>
+</xs:complexType>
+
+<xs:complexType name="ListarProduccionResponse">
+<xs:sequence>
+<xs:element name="return" type="tns:animal" minOccurs="0" maxOccurs="unbounded"/>
+</xs:sequence>
+</xs:complexType>
+
+<xs:complexType name="animal">
+<xs:sequence>
+<xs:element name="cantidadproducida" type="xs:double"/>
+<xs:element name="codMadre" type="xs:string" minOccurs="0"/>
+<xs:element name="codigo" type="xs:string" minOccurs="0"/>
+<xs:element name="descripcionComida" type="xs:string" minOccurs="0"/>
+<xs:element name="descripcionEnfermedad" type="xs:string" minOccurs="0"/>
+<xs:element name="descripcionGestacion" type="xs:string" minOccurs="0"/>
+<xs:element name="embarazos" type="xs:int"/>
+<xs:element name="estado" type="xs:int"/>
+<xs:element name="estadogestacion" type="xs:boolean"/>
+<xs:element name="estadoo" type="xs:string" minOccurs="0"/>
+<xs:element name="fecha" type="xs:string" minOccurs="0"/>
+<xs:element name="fechanacimiento" type="xs:string" minOccurs="0"/>
+<xs:element name="gestacion" type="xs:int"/>
+<xs:element name="horra" type="xs:boolean"/>
+<xs:element name="idCat" type="xs:int"/>
+<xs:element name="idProduccion" type="xs:int"/>
+<xs:element name="idcomida" type="xs:int"/>
+<xs:element name="idestado" type="xs:int"/>
+<xs:element name="idganado" type="xs:int"/>
+<xs:element name="iduser" type="xs:int"/>
+<xs:element name="login" type="xs:string" minOccurs="0"/>
+<xs:element name="nombreCat" type="xs:string" minOccurs="0"/>
+<xs:element name="pesodesaco" type="xs:double"/>
+<xs:element name="salud" type="xs:boolean"/>
+<xs:element name="sexo" type="xs:string" minOccurs="0"/>
+<xs:element name="tiempo" type="xs:int"/>
+</xs:sequence>
+</xs:complexType>
+
+<xs:complexType name="AgregarControlGestacion">
+<xs:sequence>
+<xs:element name="idGanado" type="xs:int" minOccurs="0"/>
+<xs:element name="Tiempofertil" type="xs:int" minOccurs="0"/>
+<xs:element name="Fecha" type="xs:string" minOccurs="0"/>
+<xs:element name="User" type="xs:int" minOccurs="0"/>
+</xs:sequence>
+</xs:complexType>
+
+<xs:complexType name="AgregarControlGestacionResponse">
+<xs:sequence>
+<xs:element name="return" type="xs:int"/>
+</xs:sequence>
+</xs:complexType>
+
+<xs:complexType name="BorrarGestacion">
+<xs:sequence>
+<xs:element name="Codigo" type="xs:int" minOccurs="0"/>
+</xs:sequence>
+</xs:complexType>
+
+<xs:complexType name="BorrarGestacionResponse">
+<xs:sequence>
+<xs:element name="return" type="xs:int"/>
+</xs:sequence>
+</xs:complexType>
+
+<xs:complexType name="AgregarGanado">
+<xs:sequence>
+<xs:element name="Codigo" type="xs:string" minOccurs="0"/>
+<xs:element name="CodMadre" type="xs:string" minOccurs="0"/>
+<xs:element name="Sexo" type="xs:string" minOccurs="0"/>
+<xs:element name="Salud" type="xs:boolean" minOccurs="0"/>
+<xs:element name="Fechanacimiento" type="xs:string" minOccurs="0"/>
+<xs:element name="idCat" type="xs:int" minOccurs="0"/>
+<xs:element name="idComida" type="xs:int" minOccurs="0"/>
+<xs:element name="Estado" type="xs:int" minOccurs="0"/>
+<xs:element name="idUser" type="xs:int" minOccurs="0"/>
+<xs:element name="Cantidadproducida" type="xs:double" minOccurs="0"/>
+<xs:element name="Horra" type="xs:boolean" minOccurs="0"/>
+</xs:sequence>
+</xs:complexType>
+
+<xs:complexType name="AgregarGanadoResponse">
+<xs:sequence>
+<xs:element name="return" type="xs:int"/>
+</xs:sequence>
+</xs:complexType>
+
+<xs:complexType name="ListaEnGestacion">
+<xs:sequence/>
+</xs:complexType>
+
+<xs:complexType name="ListaEnGestacionResponse">
+<xs:sequence>
+<xs:element name="return" type="tns:animal" minOccurs="0" maxOccurs="unbounded"/>
+</xs:sequence>
+</xs:complexType>
+
+<xs:complexType name="ActualizarEvento">
+<xs:sequence>
+<xs:element name="IdEvento" type="xs:int" minOccurs="0"/>
+<xs:element name="Title" type="xs:string" minOccurs="0"/>
+<xs:element name="Descripcion" type="xs:string" minOccurs="0"/>
+<xs:element name="Color" type="xs:string" minOccurs="0"/>
+<xs:element name="TextColor" type="xs:string" minOccurs="0"/>
+<xs:element name="Start" type="xs:string" minOccurs="0"/>
+<xs:element name="End" type="xs:string" minOccurs="0"/>
+</xs:sequence>
+</xs:complexType>
+
+<xs:complexType name="ActualizarEventoResponse">
+<xs:sequence>
+<xs:element name="return" type="xs:int"/>
+</xs:sequence>
+</xs:complexType>
+
+<xs:complexType name="ListarComida">
+<xs:sequence/>
+</xs:complexType>
+
+<xs:complexType name="ListarComidaResponse">
+<xs:sequence>
+<xs:element name="return" type="tns:animal" minOccurs="0" maxOccurs="unbounded"/>
+</xs:sequence>
+</xs:complexType>
+
+<xs:complexType name="ListarMadres">
+<xs:sequence/>
+</xs:complexType>
+
+<xs:complexType name="ListarMadresResponse">
+<xs:sequence>
+<xs:element name="return" type="tns:animal" minOccurs="0" maxOccurs="unbounded"/>
+</xs:sequence>
+</xs:complexType>
+
+<xs:complexType name="EliminarUsuario">
+<xs:sequence>
+<xs:element name="IdUsuario" type="xs:int" minOccurs="0"/>
+</xs:sequence>
+</xs:complexType>
+
+<xs:complexType name="EliminarUsuarioResponse">
+<xs:sequence>
+<xs:element name="return" type="xs:int"/>
+</xs:sequence>
+</xs:complexType>
+
+<xs:complexType name="ActualizarGanado">
+<xs:sequence>
+<xs:element name="idGanado" type="xs:int" minOccurs="0"/>
+<xs:element name="Codigo" type="xs:string" minOccurs="0"/>
+<xs:element name="CodMadre" type="xs:string" minOccurs="0"/>
+<xs:element name="Sexo" type="xs:string" minOccurs="0"/>
+<xs:element name="Salud" type="xs:boolean" minOccurs="0"/>
+<xs:element name="Fechanacimiento" type="xs:string" minOccurs="0"/>
+<xs:element name="idCat" type="xs:int" minOccurs="0"/>
+<xs:element name="idComida" type="xs:int" minOccurs="0"/>
+<xs:element name="Estado" type="xs:int" minOccurs="0"/>
+<xs:element name="idUser" type="xs:int" minOccurs="0"/>
+<xs:element name="Cantidadproducida" type="xs:double" minOccurs="0"/>
+<xs:element name="Horra" type="xs:boolean" minOccurs="0"/>
+</xs:sequence>
+</xs:complexType>
+
+<xs:complexType name="ActualizarGanadoResponse">
+<xs:sequence>
+<xs:element name="return" type="xs:int"/>
+</xs:sequence>
+</xs:complexType>
+
+<xs:complexType name="ListarCategoria">
+<xs:sequence/>
+</xs:complexType>
+
+<xs:complexType name="ListarCategoriaResponse">
+<xs:sequence>
+<xs:element name="return" type="tns:animal" minOccurs="0" maxOccurs="unbounded"/>
+</xs:sequence>
+</xs:complexType>
+
+<xs:complexType name="CurarGanado">
+<xs:sequence>
+<xs:element name="idGanado" type="xs:int" minOccurs="0"/>
+</xs:sequence>
+</xs:complexType>
+
+<xs:complexType name="CurarGanadoResponse">
+<xs:sequence>
+<xs:element name="return" type="xs:int"/>
+</xs:sequence>
+</xs:complexType>
+
+<xs:complexType name="EliminarGanado">
+<xs:sequence>
+<xs:element name="Codigo" type="xs:string" minOccurs="0"/>
+</xs:sequence>
+</xs:complexType>
+
+<xs:complexType name="EliminarGanadoResponse">
+<xs:sequence>
+<xs:element name="return" type="xs:int"/>
+</xs:sequence>
+</xs:complexType>
+
+<xs:complexType name="ListarVacas">
+<xs:sequence/>
+</xs:complexType>
+
+<xs:complexType name="ListarVacasResponse">
+<xs:sequence>
+<xs:element name="return" type="tns:animal" minOccurs="0" maxOccurs="unbounded"/>
+</xs:sequence>
+</xs:complexType>
+
+<xs:complexType name="ListarGanadoEnfermo">
+<xs:sequence/>
+</xs:complexType>
+
+<xs:complexType name="ListarGanadoEnfermoResponse">
+<xs:sequence>
+<xs:element name="return" type="tns:animal" minOccurs="0" maxOccurs="unbounded"/>
+</xs:sequence>
+</xs:complexType>
+
+<xs:complexType name="ListarUsuarios">
+<xs:sequence/>
+</xs:complexType>
+
+<xs:complexType name="ListarUsuariosResponse">
+<xs:sequence>
+<xs:element name="return" type="tns:persona" minOccurs="0" maxOccurs="unbounded"/>
+</xs:sequence>
+</xs:complexType>
+
+<xs:complexType name="persona">
+<xs:sequence>
+<xs:element name="color" type="xs:string" minOccurs="0"/>
+<xs:element name="descripcion" type="xs:string" minOccurs="0"/>
+<xs:element name="email" type="xs:string" minOccurs="0"/>
+<xs:element name="end" type="xs:string" minOccurs="0"/>
+<xs:element name="estado" type="xs:boolean"/>
+<xs:element name="estadoo" type="xs:string" minOccurs="0"/>
+<xs:element name="fecha" type="xs:string" minOccurs="0"/>
+<xs:element name="idEvento" type="xs:int"/>
+<xs:element name="idPrivilegio" type="xs:int"/>
+<xs:element name="idUsuario" type="xs:int"/>
+<xs:element name="login" type="xs:string" minOccurs="0"/>
+<xs:element name="nombre" type="xs:string" minOccurs="0"/>
+<xs:element name="nombrePrivilegio" type="xs:string" minOccurs="0"/>
+<xs:element name="op" type="xs:int"/>
+<xs:element name="password" type="xs:string" minOccurs="0"/>
+<xs:element name="start" type="xs:string" minOccurs="0"/>
+<xs:element name="textColor" type="xs:string" minOccurs="0"/>
+<xs:element name="title" type="xs:string" minOccurs="0"/>
+</xs:sequence>
+</xs:complexType>
+
+<xs:complexType name="EliminarEvento">
+<xs:sequence>
+<xs:element name="IdEvento" type="xs:int" minOccurs="0"/>
+</xs:sequence>
+</xs:complexType>
+
+<xs:complexType name="EliminarEventoResponse">
+<xs:sequence>
+<xs:element name="return" type="xs:int"/>
+</xs:sequence>
+</xs:complexType>
+
+<xs:complexType name="EditarProduccion">
+<xs:sequence>
+<xs:element name="idProduccion" type="xs:int" minOccurs="0"/>
+<xs:element name="CantidadProducida" type="xs:double"/>
+</xs:sequence>
+</xs:complexType>
+
+<xs:complexType name="EditarProduccionResponse">
+<xs:sequence>
+<xs:element name="return" type="xs:int"/>
+</xs:sequence>
+</xs:complexType>
+
+<xs:complexType name="ListarEventos">
+<xs:sequence/>
+</xs:complexType>
+
+<xs:complexType name="ListarEventosResponse">
+<xs:sequence>
+<xs:element name="return" type="tns:persona" minOccurs="0" maxOccurs="unbounded"/>
+</xs:sequence>
+</xs:complexType>
+
+<xs:complexType name="ListaDatosGenerales">
+<xs:sequence/>
+</xs:complexType>
+
+<xs:complexType name="ListaDatosGeneralesResponse">
+<xs:sequence>
+<xs:element name="return" type="tns:granja" minOccurs="0" maxOccurs="unbounded"/>
+</xs:sequence>
+</xs:complexType>
+
+<xs:complexType name="granja">
+<xs:sequence>
+<xs:element name="adultas" type="xs:int"/>
+<xs:element name="cargadas" type="xs:int"/>
+<xs:element name="enfermas" type="xs:int"/>
+<xs:element name="fallecidas" type="xs:int"/>
+<xs:element name="hembras" type="xs:int"/>
+<xs:element name="horras" type="xs:int"/>
+<xs:element name="machos" type="xs:int"/>
+<xs:element name="noProduciendo" type="xs:int"/>
+<xs:element name="novillos" type="xs:int"/>
+<xs:element name="terneros" type="xs:int"/>
+<xs:element name="total" type="xs:int"/>
+<xs:element name="totalProduciendo" type="xs:int"/>
+</xs:sequence>
+</xs:complexType>
+
+<xs:complexType name="AgregarEvento">
+<xs:sequence>
+<xs:element name="Title" type="xs:string" minOccurs="0"/>
+<xs:element name="Descripcion" type="xs:string" minOccurs="0"/>
+<xs:element name="Color" type="xs:string" minOccurs="0"/>
+<xs:element name="TextColor" type="xs:string" minOccurs="0"/>
+<xs:element name="Start" type="xs:string" minOccurs="0"/>
+<xs:element name="End" type="xs:string" minOccurs="0"/>
+<xs:element name="user" type="xs:int" minOccurs="0"/>
+</xs:sequence>
+</xs:complexType>
+
+<xs:complexType name="AgregarEventoResponse">
+<xs:sequence>
+<xs:element name="return" type="xs:int"/>
+</xs:sequence>
+</xs:complexType>
+
+<xs:complexType name="AgregarUsuario">
+<xs:sequence>
+<xs:element name="Nombre" type="xs:string" minOccurs="0"/>
+<xs:element name="Login" type="xs:string" minOccurs="0"/>
+<xs:element name="Password" type="xs:string" minOccurs="0"/>
+<xs:element name="Email" type="xs:string" minOccurs="0"/>
+<xs:element name="Estado" type="xs:boolean" minOccurs="0"/>
+<xs:element name="IdPrivilegio" type="xs:int" minOccurs="0"/>
+</xs:sequence>
+</xs:complexType>
+
+<xs:complexType name="AgregarUsuarioResponse">
+<xs:sequence>
+<xs:element name="return" type="xs:int"/>
+</xs:sequence>
+</xs:complexType>
+
+<xs:complexType name="ListarGanado">
+<xs:sequence/>
+</xs:complexType>
+
+<xs:complexType name="ListarGanadoResponse">
+<xs:sequence>
+<xs:element name="return" type="tns:animal" minOccurs="0" maxOccurs="unbounded"/>
+</xs:sequence>
+</xs:complexType>
+
+<xs:complexType name="EditarEstadoGestacion">
+<xs:sequence>
+<xs:element name="Codigo" type="xs:int" minOccurs="0"/>
+<xs:element name="Estado" type="xs:boolean" minOccurs="0"/>
+</xs:sequence>
+</xs:complexType>
+
+<xs:complexType name="EditarEstadoGestacionResponse">
+<xs:sequence>
+<xs:element name="return" type="xs:int"/>
+</xs:sequence>
+</xs:complexType>
+
+<xs:complexType name="ListarPrivilegios">
+<xs:sequence/>
+</xs:complexType>
+
+<xs:complexType name="ListarPrivilegiosResponse">
+<xs:sequence>
+<xs:element name="return" type="tns:persona" minOccurs="0" maxOccurs="unbounded"/>
+</xs:sequence>
+</xs:complexType>
+
+<xs:complexType name="ValidarAcceso">
+<xs:sequence>
+<xs:element name="Login" type="xs:string" minOccurs="0"/>
+<xs:element name="Password" type="xs:string" minOccurs="0"/>
+</xs:sequence>
+</xs:complexType>
+
+<xs:complexType name="ValidarAccesoResponse">
+<xs:sequence>
+<xs:element name="return" type="tns:persona" minOccurs="0"/>
+</xs:sequence>
+</xs:complexType>
+</xs:schema>

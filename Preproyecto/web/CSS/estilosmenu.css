@@ -1,0 +1,77 @@
+/*ESTILO DE COLOR AL PASAR MOUSE*/
+            #myred li > a:hover{
+                background-color: red;
+            }
+
+            #myred li.active a{
+                background-color: red !important;
+            }
+            #myred ul.nav a:hover, ul.nav a:focus, ul.nav a:active {
+                background-color: red;
+            }
+            
+            #sidb{
+                width: 20% !important;
+            }
+
+            
+             #btnhambur #sidebar_btn{
+                color: #000000;
+                font-size: 100%;
+                transition: 0.5s;
+                transition-property: color;
+            }
+            
+            #btnhambur #sidebar_btn:hover{
+                color: red;
+            }
+           
+            /*Menu se adapta a pantallas con menos resolucion*/
+            @media screen and (max-width: 1400px)
+            {
+                label #sidebar_btn{
+                    
+                    visibility: hidden;
+                }
+                #sidb #myred{
+                    width: 100px !important;
+                    transition: 0.5s;
+                }
+                #sidb #granj {
+                    width: 70px;
+                }
+
+                #sidb{
+                    width: 8.3% !important;
+                }
+
+                #sidb #buttonhamb label #sidebar_btn{
+                    left: 7%;
+                }
+
+                #sidb #myred #ite label{
+                    display: none;
+                }
+
+                #sidb #myred span{
+                    display: none;
+                }
+
+                #sidb #myred a strong{
+                    display: none;
+                }
+
+                #sidb #myred #granj{
+                    width: 70px;
+                    height: 70px;
+                }
+
+
+                #sidb #myred #ite .iconify {
+                    justify-content: center;
+                    font-size: 200%;
+                    margin-left: -20px;
+                    width: 65px;
+                }   
+            }
+            

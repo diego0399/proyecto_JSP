@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<catalog xmlns="urn:oasis:names:tc:entity:xmlns:xml:catalog" prefer="system">
+    <system systemId="http://localhost:8080/wsData/wsDatos?wsdl" uri="src/conf/xml-resources/web-service-references/wsDatos/wsdl/localhost_8080/wsData/wsDatos.wsdl"/>
+    <system systemId="http://localhost:8080/wsData/wsDatos?xsd=1" uri="src/conf/xml-resources/web-service-references/wsDatos/wsdl/localhost_8080/wsData/wsDatos.xsd_1.xsd"/>
+</catalog>
